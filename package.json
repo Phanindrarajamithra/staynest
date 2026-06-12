@@ -1,0 +1,20 @@
+{
+  "name": "staynest",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:mobile": "npm run start --workspace=mobile",
+    "dev:owner-web": "npm run dev --workspace=owner-web",
+    "dev:admin-web": "npm run dev --workspace=admin-web",
+    "seed": "npm run seed --workspace=backend",
+    "build:packages": "npm run build --workspace=@staynest/shared-types && npm run build --workspace=@staynest/api-client"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
